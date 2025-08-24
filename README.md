@@ -19,7 +19,8 @@ A simple fungible token implementation built with Clarity for the Stacks blockch
 - **Owner**: Contract deployer (tx-sender)
 - **Contract Identifier: STQPVK356Y5N3ZDWVXJKFSZ77ET1TSQ620A4FAA5.token**
 
-### Contract ScreenShot: 
+### Contract ScreenShot: <img width="1920" height="1200" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/8a966907-eb54-43fe-92d9-a52a5f2a08cf" />
+
 
 ## Contract Functions
 
